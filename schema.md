@@ -38,9 +38,10 @@ Welcome to the Full-Stack-Project wiki!
 
 ### `reviews`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`        | integer   | not null, primary key          |
-| `body`      | text      | not null                       |
-| `postive`   | boolean   | not null                       |
-| `user_id`   | integer   | not null, indexed, foreign key |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `body`        | text      | not null                       |
+| `postive`     | boolean   | not null                       |
+| `author_id`   | integer   | not null, indexed, foreign key |
+| `tasker_id`   | integer   | not null, indexed, foreign key |
