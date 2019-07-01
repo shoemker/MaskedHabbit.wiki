@@ -36,7 +36,7 @@ Welcome to the Full-Stack-Project wiki!
 | `updated_at`     | datetime      | not null                       |
 
 
-### `reviews`
+### `reviews` (maybe)
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
