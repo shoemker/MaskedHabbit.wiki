@@ -10,10 +10,8 @@ Welcome to the Full-Stack-Project wiki!
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, unique          |
 | `e-mail`          | string        | not null, unique, indexed |
-| `price_per_hour`  | float         | not null                  |
-| `num_reviews`     | integer       |                           |
-| `is_tasker`       | boolean       | not null                  |
-| `rating`          | integer       |                           |
+| `price_per_hour`  | float         | not null                  |                |
+| `is_tasker`       | boolean       | not null                  |                     |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
@@ -42,6 +40,6 @@ Welcome to the Full-Stack-Project wiki!
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `body`        | text      | not null                       |
-| `postive`     | boolean   | not null                       |
+| `score`       | integer   | not null                       |
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `tasker_id`   | integer   | not null, indexed, foreign key |
