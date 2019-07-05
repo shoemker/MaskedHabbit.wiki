@@ -1,14 +1,27 @@
+<ol>
+  <li>User auth
+    <ul>
+      <li>Ability to sign up, login, logout</li>
+      <li> 2 or 3 days </li>
+    </ul>
+  </li>
+<li>Hosted on Heroku</li>
+     <ul>
+      <li>Ability to sign up, login, logout</li>
+      <li> 2 or 3 days </li>
+    </ul>
 
-User auth
+<li>Production Readme</li>
 
-Choose a task
+<li>Choose a task</li>
 
-Provide task details
+<li>Provide task details</li>
 
-Select price & confirm
+<li>Select price & confirm</li>
 
-Get assigned a tasker
+<li>Get assigned a tasker</li>
 
-Bonus: Become a Tasker
+<li>Bonus: Become a Tasker</li>
 
-Bonus: Fake Payment & Billing
+<li>Bonus: Fake Payment & Billing</li>
+</ol>
