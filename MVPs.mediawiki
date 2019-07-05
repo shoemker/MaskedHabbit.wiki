@@ -1,3 +1,4 @@
+MaskedHabbit is a clone of TaskRabbit and the Minimum Viable Products are:
 <ol>
   <li>User auth
     <ul>
@@ -5,23 +6,35 @@
       <li> 2 or 3 days </li>
     </ul>
   </li>
-<li>Hosted on Heroku</li>
-     <ul>
-      <li>Ability to sign up, login, logout</li>
-      <li> 2 or 3 days </li>
-    </ul>
+ <li>Hosted on Heroku</li>
 
-<li>Production Readme</li>
 
-<li>Choose a task</li>
+ <li>Production Readme</li>
+ 
+ <li>Tasks
+  <ul>
+   <li> categories of tasks</li>
+   <li> can choose one or search for one</li>
+  </ul>
+ </li>
 
-<li>Provide task details</li>
+ <li>Task details
+  <ul>
+   <li> details of what work you need<li>
+   <li> day, time </li>
+  </ul>
+ </li>
 
-<li>Select price & confirm</li>
 
-<li>Get assigned a tasker</li>
-
-<li>Bonus: Become a Tasker</li>
-
-<li>Bonus: Fake Payment & Billing</li>
+ <li>Price & confirm
+  <ul>
+   <li> choose an available and matching tasker</li>
+  </ul>
+ </li>
+ <li>Get assigned a tasker
+  <ul>
+   <li> bookings show up in the user's dashboard</li>
+   <li> ability to cancel any tasks that haven't been started yet</li>
+  </ul>
+  </li>
 </ol>
