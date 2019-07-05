@@ -3,18 +3,27 @@ MaskedHabbit is a clone of TaskRabbit and the Minimum Viable Products are:
   <li>User auth
     <ul>
       <li>Ability to sign up, login, logout</li>
-      <li> 2 or 3 days </li>
+      <li> should take 2 or 3 days </li>
     </ul>
-  </li>
- <li>Hosted on Heroku</li>
+ </li>
 
+ <li>Hosted on Heroku
+    <ul>
+      <li>should take about an hour to set up </li>
+    </ul>
+ </li>
 
- <li>Production Readme</li>
+ <li>Production Readme
+    <ul>
+      <li> ongoing </li>
+    </ul>
+ </li>
  
  <li>Tasks
   <ul>
    <li> categories of tasks</li>
    <li> can choose one or search for one</li>
+   <li> should take 2 days </li>
   </ul>
  </li>
 
@@ -22,6 +31,7 @@ MaskedHabbit is a clone of TaskRabbit and the Minimum Viable Products are:
   <ul>
    <li> details of what work you need<li>
    <li> day, time </li>
+   <li> should take 2 days </li>
   </ul>
  </li>
 
@@ -29,12 +39,14 @@ MaskedHabbit is a clone of TaskRabbit and the Minimum Viable Products are:
  <li>Price & confirm
   <ul>
    <li> choose an available and matching tasker</li>
+   <li> should take 2 days </li>
   </ul>
  </li>
  <li>Get assigned a tasker
   <ul>
    <li> bookings show up in the user's dashboard</li>
    <li> ability to cancel any tasks that haven't been started yet</li>
+   <li> should take 2 days </li>
   </ul>
   </li>
 </ol>
