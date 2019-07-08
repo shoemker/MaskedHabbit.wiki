@@ -29,7 +29,7 @@ Welcome to the Full-Stack-Project wiki!
 | `vehicle_needed` | boolean       | not null                       |
 | `completed`      | boolean       | not null                       |
 | `user_id`        | integer       | not null, indexed, foreign key |
-| `tasker_id`      | integer       | not null, indexed, foreign key |
+| `tasker_id`      | integer       | indexed, foreign key |
 | `created_at`     | datetime      | not null                       |
 | `updated_at`     | datetime      | not null                       |
 
