@@ -5,22 +5,22 @@ entitites: {
     1: {
       id: 1,
       username: jay,
-      tasks_authored: [1],
-      tasks_assign: [],
+      tasksAuthored: [1],
+      tasksAssign: [],
     }
     3: {
       id: 3,
       username: bill,			
-      tasks_authored: [],
-      tasks_assign: [1],			
+      tasksAuthored: [],
+      tasksAssign: [1],			
     }
   },
   tasks: {
     1: {
       id: 1,
       description: "mow lawn"
-      user_id: 1,
-      tasker_id: 3
+      userId: 1,
+      taskerId: 3
     }
   }
   reviews: {
@@ -28,8 +28,8 @@ entitites: {
       id: 4,
       body: "Excellent work",
       positive: true,
-      author_id: 1,
-      tasker_id:3
+      authorId: 1,
+      taskerId:3
     }
   }
 }
