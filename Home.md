@@ -1,4 +1,4 @@
-<a href="http://masked-habbit.herokuapp.com/#/">MaskedHabbit</a>
+<a href="http://masked-habbit.herokuapp.com/#/">MaskedHabbit on heroku</a>
 
 <ul>
  <li><a href="https://github.com/shoemker/MaskedHabbit/wiki/MVPs">MVPs</a></li>
